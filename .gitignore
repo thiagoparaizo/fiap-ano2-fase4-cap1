@@ -1,0 +1,15 @@
+# ── Datasets e modelos (Fase 4 – Visão Computacional) ──
+chest_xray/
+*.npz
+*.h5
+*.keras
+*.weights
+kaggle.json
+
+# ── Jupyter / Colab ──
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# ── Cache de modelos pré-treinados ──
+~/.keras/
+.cache/
